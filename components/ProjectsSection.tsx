@@ -163,7 +163,7 @@ const PROJECTS: ProjectData[] = [
       'Shipped containerized full-stack architectures demonstrating clean REST/WebSocket APIs and responsive UI state sync.',
     role: 'Full-Stack Creator & Maintainer',
     gradient: 'from-orange-500/20 via-amber-500/10 to-transparent',
-    demoUrl: 'https://github.com/Ronak501/profile-analyzer',
+    demoUrl: 'https://github.com/Ronak501/Ornitech-TaskManager',
     caseStudy: {
       problem:
         'Teams and creators need fast, self-hostable full-stack templates that combine Python AI/analytics backends with real-time TypeScript/React frontends.',
@@ -175,6 +175,112 @@ const PROJECTS: ProjectData[] = [
       keyResults: [
         'Publicly available open-source repositories on GitHub (@Ronak501)',
         'Demonstrates end-to-end TypeScript + Python full-stack engineering with Docker',
+      ],
+    },
+  },
+  {
+    id: 'adpilot-ai',
+    title: 'AdPilot AI',
+    category: 'ai',
+    tags: ['LangGraph', 'FastAPI', 'Python', 'Multi-Agent', 'Campaign AI'],
+    proof: '⚡ Open-Source on GitHub (@Ronak501/adpilot-ai)',
+    description:
+      'Multi-agent marketing operations engine built with Python, LangGraph, and FastAPI for automated campaign budget allocation, evidence checks, and creative review.',
+    outcome:
+      'Stateful LangGraph agent orchestration validating ad claims and budget allocation before execution.',
+    role: 'AI Agent & Backend Architect',
+    gradient: 'from-violet-500/20 via-purple-500/10 to-transparent',
+    demoUrl: 'https://github.com/Ronak501/adpilot-ai',
+    caseStudy: {
+      problem:
+        'Performance marketing teams waste budget on unverified ad claims and slow manual creative compliance reviews.',
+      architecture: [
+        'LangGraph stateful multi-agent workflow separating allocation, evidence verification, and creative review',
+        'FastAPI asynchronous backend exposing structured decision traces and guardrail checks',
+        'Deterministic schema validation preventing ungrounded campaign recommendations',
+      ],
+      keyResults: [
+        'Open-source Python + LangGraph + FastAPI architecture on GitHub',
+        'Automated pre-flight evidence and creative policy checks',
+      ],
+    },
+  },
+  {
+    id: 'waste-material-classification',
+    title: 'Waste Material Classification (YOLO11 + CLIP)',
+    category: 'ai',
+    tags: ['YOLO11', 'CLIP ViT-B/32', 'Computer Vision', 'LBP + HSV', 'Live Demo'],
+    proof: '🔬 Multi-Modal Attention Fusion · Live Web App',
+    description:
+      'Automated municipal waste material classification fusing YOLO11 object detection with CLIP ViT-B/32 embeddings and texture/color descriptors (LBP + HSV).',
+    outcome:
+      'Deployed interactive classification interface on Vercel backed by multi-modal attention fusion.',
+    role: 'Computer Vision Researcher & Developer',
+    gradient: 'from-emerald-500/20 via-lime-500/10 to-transparent',
+    demoUrl: 'https://wasteclassification-phi.vercel.app',
+    caseStudy: {
+      problem:
+        'Single-backbone waste classifiers struggle to distinguish visually similar plastics, metals, and organic materials under cluttered municipal lighting.',
+      architecture: [
+        'YOLO11 localization combined with CLIP ViT-B/32 semantic visual features',
+        'Handcrafted Local Binary Patterns (LBP) and HSV color histograms fused via attention',
+        'Web frontend deployed on Vercel for live material inspection',
+      ],
+      keyResults: [
+        'Multi-modal fusion combining deep vision transformers with texture/color features',
+        'Publicly accessible live demo and GitHub repository',
+      ],
+    },
+  },
+  {
+    id: 'glacier-segmentation',
+    title: 'Glacier Segmentation',
+    category: 'ai',
+    tags: ['Python', 'Remote Sensing', 'Segmentation', 'Earth Observation', 'Live Demo'],
+    proof: '🛰️ Satellite Imagery Segmentation · Live App',
+    description:
+      'Remote-sensing computer vision pipeline for automated glacier boundary segmentation from satellite imagery with an interactive web preview.',
+    outcome:
+      'Built end-to-end Python segmentation workflow paired with a live Vercel web interface.',
+    role: 'Geospatial ML Engineer',
+    gradient: 'from-sky-500/20 via-cyan-500/10 to-transparent',
+    demoUrl: 'https://glacier-segmentation.vercel.app',
+    caseStudy: {
+      problem:
+        'Manual delineation of glacier boundaries across multi-band satellite imagery is slow and error-prone.',
+      architecture: [
+        'Python remote-sensing preprocessing and pixel-wise glacier mask segmentation',
+        'Interactive web viewer deployed on Vercel for inspecting segmented outputs',
+      ],
+      keyResults: [
+        'Automated glacier boundary extraction from satellite imagery',
+        'Live deployment at glacier-segmentation.vercel.app',
+      ],
+    },
+  },
+  {
+    id: 'pennybookkeeper',
+    title: 'PennyBookkeeper',
+    category: 'fullstack',
+    tags: ['TypeScript', 'Next.js', 'FinTech', 'Bookkeeping', 'Live Product'],
+    proof: '💼 Live Production Web App (pennybookkeeper.com)',
+    description:
+      'Modern TypeScript bookkeeping and financial tracking web application designed for clean expense categorization and cash-flow visibility.',
+    outcome:
+      'Shipped live production web app at pennybookkeeper.com with open-source TypeScript codebase.',
+    role: 'Full-Stack Developer',
+    gradient: 'from-teal-500/20 via-emerald-500/10 to-transparent',
+    demoUrl: 'https://www.pennybookkeeper.com',
+    caseStudy: {
+      problem:
+        'Small teams and solo founders need lightweight, fast bookkeeping without bloated enterprise accounting suites.',
+      architecture: [
+        'TypeScript + Next.js full-stack web architecture with responsive ledger views',
+        'Streamlined transaction entry and financial summary workflows',
+      ],
+      keyResults: [
+        'Live in production at pennybookkeeper.com',
+        'Open-source TypeScript repository on GitHub (@Ronak501/Pennybookkeeper)',
       ],
     },
   },
@@ -209,28 +315,49 @@ export default function ProjectsSection() {
         }
       })
       .catch(() => {
-        // Fallback default repos
+        // Fallback default repos matching @Ronak501
         setGitHubRepos([
           {
-            name: 'profile-analyzer',
-            description: 'Social Media Analyzer with FastAPI backend & React frontend',
-            html_url: 'https://github.com/Ronak501/profile-analyzer',
-            stargazers_count: 2,
+            name: 'adpilot-ai',
+            description: 'Campaign allocation, evidence checks and creative review with Python, LangGraph and FastAPI',
+            html_url: 'https://github.com/Ronak501/adpilot-ai',
+            stargazers_count: 0,
             language: 'Python',
           },
           {
-            name: 'task_management',
-            description: 'Collaborative real-time task manager with WebSockets & Docker',
-            html_url: 'https://github.com/Ronak501/task_management',
-            stargazers_count: 1,
+            name: 'MyEntryPass',
+            description: 'Digital event ticketing platform with rotating QR passes and live check-in',
+            html_url: 'https://github.com/Ronak501/MyEntryPass',
+            stargazers_count: 3,
             language: 'TypeScript',
           },
           {
-            name: 'Portfolio',
-            description: 'Modern Next.js portfolio website with live themes & interactive studio',
-            html_url: 'https://github.com/Ronak501/Portfolio',
-            stargazers_count: 3,
+            name: 'waste-material-classification',
+            description: 'Multi-Modal Attention Fusion for Automated Municipal Waste Material Classification (YOLO11 + CLIP ViT-B/32 + LBP + HSV)',
+            html_url: 'https://github.com/Ronak501/waste-material-classification',
+            stargazers_count: 0,
+            language: 'Jupyter Notebook',
+          },
+          {
+            name: 'Glacier-Segmentation',
+            description: 'Satellite imagery glacier boundary segmentation pipeline and live viewer',
+            html_url: 'https://github.com/Ronak501/Glacier-Segmentation',
+            stargazers_count: 1,
+            language: 'Python',
+          },
+          {
+            name: 'Pennybookkeeper',
+            description: 'Lightweight TypeScript bookkeeping and financial tracking web application',
+            html_url: 'https://github.com/Ronak501/Pennybookkeeper',
+            stargazers_count: 2,
             language: 'TypeScript',
+          },
+          {
+            name: 'MCP_RAG',
+            description: 'Model Context Protocol (MCP) + Retrieval-Augmented Generation pipeline in Python',
+            html_url: 'https://github.com/Ronak501/MCP_RAG',
+            stargazers_count: 1,
+            language: 'Python',
           },
         ]);
       })

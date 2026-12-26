@@ -75,9 +75,9 @@ export default function Navbar() {
 
   const navLinks = [
     { label: 'Home', href: '/' },
-    { label: 'Work & Ventures', href: '/work' },
+    { label: 'Work', href: '/work' },
     { label: 'Skills', href: '/skills' },
-    { label: 'Certifications', href: '/certifications' },
+    { label: 'Credentials', href: '/certifications' },
     { label: 'About', href: '/about' },
     { label: 'Contact', href: '/contact' },
   ];
@@ -88,7 +88,7 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 border-b border-border bg-background/85 backdrop-blur-md transition-colors duration-300">
       {/* Scroll progress bar */}
       <div
-        className="absolute inset-x-0 -bottom-px h-[2px] bg-accent transition-all duration-75 ease-out shadow-[0_0_8px_rgb(var(--accent-ink))]"
+        className="absolute inset-x-0 -bottom-px h-[2px] bg-accent/80 transition-all duration-75 ease-out"
         style={{ width: `${scrollProgress}%` }}
       />
 

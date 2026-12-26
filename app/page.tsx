@@ -85,19 +85,36 @@ export default function HomePage() {
       </section>
 
       <section className="border-b border-border bg-card/30 py-20 sm:py-24">
-        <div className="mx-auto grid max-w-6xl gap-8 px-4 sm:px-6 lg:grid-cols-[1fr_auto] lg:items-center lg:px-8">
-          <div className="max-w-3xl">
-            <p className="text-sm font-semibold text-accent">A little about me</p>
-            <h2 className="mt-2 font-heading text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-              Student, founder, and builder in Surat.
-            </h2>
-            <p className="mt-4 text-base leading-relaxed text-muted-foreground">
-              I’m studying Computer Engineering at SCET and building products through Ornitech. My work spans web platforms, computer vision, and voice interfaces. I enjoy taking an idea from an early sketch through implementation and into use.
-            </p>
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-center">
+            <div className="max-w-3xl">
+              <p className="text-sm font-semibold text-accent">A little about me</p>
+              <h2 className="mt-2 font-heading text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+                Student, founder, and builder in Surat.
+              </h2>
+              <p className="mt-4 text-base leading-relaxed text-muted-foreground">
+                I’m studying Computer Engineering at SCET and building products through Ornitech. My work spans web platforms, computer vision, and voice interfaces. I enjoy taking an idea from an early sketch through implementation and into use.
+              </p>
+            </div>
+            <Link href="/about" className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-foreground hover:text-accent">
+              More about me <ArrowRight className="size-4" />
+            </Link>
           </div>
-          <Link href="/about" className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-foreground hover:text-accent">
-            More about me <ArrowRight className="size-4" />
-          </Link>
+
+          <dl className="mt-10 grid gap-6 border-t border-border pt-8 sm:grid-cols-3">
+            <div>
+              <dt className="text-xs font-medium uppercase tracking-wider text-muted-foreground">Grants &amp; Credits</dt>
+              <dd className="mt-1 font-heading text-lg font-bold text-foreground">₹5.87L+ INR &amp; $32.5K Cloud</dd>
+            </div>
+            <div>
+              <dt className="text-xs font-medium uppercase tracking-wider text-muted-foreground">Core Stack</dt>
+              <dd className="mt-1 font-heading text-lg font-bold text-foreground">Next.js · FastAPI · YOLOv8</dd>
+            </div>
+            <div>
+              <dt className="text-xs font-medium uppercase tracking-wider text-muted-foreground">Recognition</dt>
+              <dd className="mt-1 font-heading text-lg font-bold text-foreground">NASA, ISRO &amp; SSIP Finalist</dd>
+            </div>
+          </dl>
         </div>
       </section>
 

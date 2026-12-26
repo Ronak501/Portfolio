@@ -17,7 +17,7 @@ export default function WorkPage() {
   return (
     <div className="py-6">
       {/* Quick In-Page Section Anchor Jump Bar */}
-      <div className="sticky top-16 z-30 border-b border-border bg-background/80 backdrop-blur-md py-3 transition-colors">
+      <div className="border-b border-border bg-background py-3">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-3 overflow-x-auto no-scrollbar">
           <span className="text-xs font-mono font-bold uppercase tracking-wider text-muted-foreground shrink-0 hidden sm:inline">
             Ecosystem Navigator:

@@ -1,19 +1,13 @@
 'use client';
 
 import Link from 'next/link';
-import { ArrowUp, Play, Heart } from 'lucide-react';
+import { ArrowUp } from 'lucide-react';
 import { sound } from '@/lib/audio';
 
 export default function Footer() {
   const scrollToTop = () => {
     sound.playClick();
     window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
-
-  const handleReplayIntro = () => {
-    sound.playClick();
-    sessionStorage.removeItem('intro-seen');
-    window.location.reload();
   };
 
   return (
@@ -54,18 +48,9 @@ export default function Footer() {
           <div className="flex items-center gap-3">
             <button
               type="button"
-              onClick={handleReplayIntro}
-              className="inline-flex items-center gap-1.5 rounded-full border border-border bg-background px-3 py-1.5 text-xs font-semibold text-muted-foreground hover:text-foreground hover:border-accent/40 transition-colors"
-            >
-              <Play className="size-3 text-accent" />
-              <span>Replay Intro</span>
-            </button>
-
-            <button
-              type="button"
               onClick={scrollToTop}
               aria-label="Back to top"
-              className="flex size-8 items-center justify-center rounded-full border border-border bg-background text-muted-foreground hover:text-foreground hover:border-accent/40 transition-colors"
+              className="flex size-9 items-center justify-center rounded-full border border-border bg-background text-muted-foreground hover:text-foreground hover:border-accent/40 transition-colors"
             >
               <ArrowUp className="size-4" />
             </button>
@@ -85,9 +70,7 @@ export default function Footer() {
             </Link>
           </nav>
 
-          <p className="flex items-center gap-1">
-            Built with Next.js & Tailwind CSS. Inspired by synitx.dev.
-          </p>
+          <p>Surat, Gujarat, India</p>
         </div>
       </div>
     </footer>

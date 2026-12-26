@@ -295,7 +295,7 @@ export const PROJECTS: ProjectItem[] = [
       'Shipped containerized full-stack architectures demonstrating clean REST/WebSocket APIs and responsive UI state sync.',
     role: 'Full-Stack Creator & Maintainer',
     tags: ['React', 'Next.js', 'FastAPI', 'WebSockets', 'Docker', 'TypeScript'],
-    demoUrl: 'https://github.com/Ronak501/profile-analyzer',
+    demoUrl: 'https://github.com/Ronak501/Ornitech-TaskManager',
     architecture: [
       'FastAPI REST & asynchronous analytics engine paired with a responsive React/TypeScript frontend',
       'Bi-directional WebSocket state synchronization for instant multi-user task board updates',
@@ -304,6 +304,83 @@ export const PROJECTS: ProjectItem[] = [
     keyResults: [
       'Publicly available open-source repositories on GitHub (@Ronak501)',
       'Demonstrates end-to-end TypeScript + Python full-stack engineering with Docker',
+    ],
+  },
+  {
+    id: 'adpilot-ai',
+    title: 'AdPilot AI',
+    category: 'ai',
+    proof: 'Open-Source LangGraph + FastAPI Agent System',
+    description:
+      'Campaign allocation, evidence checks, and creative review built with Python, LangGraph, and FastAPI.',
+    outcome:
+      'Stateful multi-agent pipeline validating marketing claims and budget allocation.',
+    role: 'AI Agent & Backend Architect',
+    tags: ['LangGraph', 'FastAPI', 'Python', 'Multi-Agent', 'Campaign AI'],
+    demoUrl: 'https://github.com/Ronak501/adpilot-ai',
+    architecture: [
+      'LangGraph stateful multi-agent workflow separating allocation, evidence checks, and creative review',
+      'FastAPI backend with structured decision traces',
+    ],
+    keyResults: [
+      'Open-source repository at github.com/Ronak501/adpilot-ai',
+    ],
+  },
+  {
+    id: 'waste-material-classification',
+    title: 'Waste Material Classification (YOLO11 + CLIP)',
+    category: 'ai',
+    proof: 'Multi-Modal Attention Fusion · Live Web App',
+    description:
+      'Automated municipal waste material classification using YOLO11 + CLIP ViT-B/32 + LBP + HSV attention fusion.',
+    outcome:
+      'Live web interface deployed at wasteclassification-phi.vercel.app.',
+    role: 'Computer Vision Researcher & Developer',
+    tags: ['YOLO11', 'CLIP ViT-B/32', 'Computer Vision', 'LBP', 'HSV'],
+    demoUrl: 'https://wasteclassification-phi.vercel.app',
+    architecture: [
+      'YOLO11 localization fused with CLIP ViT-B/32 semantic embeddings and LBP/HSV descriptors',
+    ],
+    keyResults: [
+      'Deployed live on Vercel with open-source notebook/pipeline on GitHub',
+    ],
+  },
+  {
+    id: 'glacier-segmentation',
+    title: 'Glacier Segmentation',
+    category: 'ai',
+    proof: 'Satellite Imagery Segmentation · Live App',
+    description:
+      'Python remote-sensing pipeline for automated glacier boundary segmentation from satellite imagery.',
+    outcome:
+      'Live viewer deployed at glacier-segmentation.vercel.app.',
+    role: 'Geospatial ML Engineer',
+    tags: ['Python', 'Remote Sensing', 'Segmentation', 'Earth Observation'],
+    demoUrl: 'https://glacier-segmentation.vercel.app',
+    architecture: [
+      'Python satellite segmentation model paired with an interactive web viewer',
+    ],
+    keyResults: [
+      'Live deployment at glacier-segmentation.vercel.app',
+    ],
+  },
+  {
+    id: 'pennybookkeeper',
+    title: 'PennyBookkeeper',
+    category: 'fullstack',
+    proof: 'Live Production Web App (pennybookkeeper.com)',
+    description:
+      'TypeScript bookkeeping and financial tracking web application for lightweight expense and ledger management.',
+    outcome:
+      'Shipped live production app at pennybookkeeper.com.',
+    role: 'Full-Stack Developer',
+    tags: ['TypeScript', 'Next.js', 'FinTech', 'Bookkeeping'],
+    demoUrl: 'https://www.pennybookkeeper.com',
+    architecture: [
+      'TypeScript + Next.js full-stack web application',
+    ],
+    keyResults: [
+      'Live in production at pennybookkeeper.com',
     ],
   },
 ];

@@ -4,8 +4,6 @@ import './globals.css';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import SoundPlayer from '@/components/SoundPlayer';
-import CustomCursor from '@/components/CustomCursor';
-import CommandPostLoader from '@/components/CommandPostLoader';
 import GlobalAiWidget from '@/components/GlobalAiWidget';
 import { ThemeProvider } from '@/components/ThemeProvider';
 
@@ -94,12 +92,6 @@ export default function RootLayout({
         className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable} antialiased selection:bg-accent/25 selection:text-foreground min-h-screen flex flex-col`}
       >
         <ThemeProvider>
-          {/* Global Command Post Route Dispatcher */}
-          <CommandPostLoader />
-
-          {/* Global Trailing Cursor */}
-          <CustomCursor />
-
           {/* Global Ambient Audio Equalizer */}
           <SoundPlayer />
 
